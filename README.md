@@ -230,7 +230,7 @@ Initial Description and Link: _TBD_
 Revision/Addition Description and Link: _TBD_
 
 ### Samantha M
-Initial Description and Link: _TBD_
+Initial Description and Link: Exploring Social Media with Tidyverse. (https://github.com/Sampro24/DATA607Homeworks/blob/main/DATA607TV1.qmd)
 
 Revision/Addition Description and Link: _TBD_
 
