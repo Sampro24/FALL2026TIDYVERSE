@@ -232,7 +232,7 @@ Revision/Addition Description and Link: _TBD_
 ### Samantha M
 Initial Description and Link: Exploring Social Media with Tidyverse. (https://github.com/Sampro24/DATA607Homeworks/blob/main/DATA607TV1.qmd)
 
-Revision/Addition Description and Link: This extension builds on the original N64 genre counts, using group_by(), summarise(), and pivot_longer() to compare genres by sales rather than record counts, and to show how genre popularity varies across North America, Europe, Japan, and other regions. DATA607TVE.qmd
+Revision/Addition Description and Link: This extension builds on the original N64 genre counts, using group_by(), summarise(), and pivot_longer() to compare genres by sales rather than record counts, and to show how genre popularity varies across North America, Europe, Japan, and other regions. (https://github.com/Sampro24/DATA607Homeworks/blob/main/DATA607TVE.qmd)
 
 ### Shanice S
 Initial Description and Link: _TBD_
